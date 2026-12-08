@@ -1,19 +1,18 @@
-"""Entry program for the make.fun bounty "The GPS Has No Idea Where You Are".
+"""GPS one-liner for the make.fun bounty "The GPS Has No Idea Where You Are".
 
-Running it writes the entry -- one line of dialogue spoken by a GPS unit
-to a driver who is completely lost -- to $MAKEFUN_OUTPUT_DIR/entry.txt
-(default /output/entry.txt) and prints the path.
-
-Python 3.13, standard library only. Deterministic: the same line every run.
+Writes a single line of GPS dialogue for a completely lost driver to
+$MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt) and prints the
+path. Python 3.13, standard library only. Deterministic: the same line
+every run.
 """
 
 import os
 import shutil
 
 ENTRY = (
-    "In 200 metres, turn right. Your destination is the river. "
-    "I have checked the route twice, and I have never been more certain "
-    "about anything in my life."
+    "In 200 metres, turn right. Your destination is on the left. "
+    "It is a field. It has always been a field. "
+    "I have never lied to you before, and I am starting now."
 )
 
 
